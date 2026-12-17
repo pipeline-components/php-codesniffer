@@ -1,4 +1,4 @@
-FROM composer:2.11.3 as composer
+FROM composer:2.11.4 as composer
 
 FROM php:8.6.0-alpine3.24 as build
 COPY --from=composer /usr/bin/composer /usr/bin/composer
